@@ -11,7 +11,7 @@ services:
   worker:
     env_file:
       - ../.env
-    image: kitware/cdash
+    image: kitware/cdash:v4.5.0
     build:
       context: ..
       target: cdash
